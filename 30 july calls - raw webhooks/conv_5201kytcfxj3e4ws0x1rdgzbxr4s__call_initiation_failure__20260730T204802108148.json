@@ -1,0 +1,107 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1785444481,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_5201kytcfxj3e4ws0x1rdgzbxr4s",
+    "user_id": "+12156525810",
+    "failure_reason": "no-answer",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+12156525810",
+        "ToState": "PA",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Thu, 30 Jul 2026 20:48:01 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "480",
+        "CallerState": "AR",
+        "ToZip": "19446",
+        "SequenceNumber": "2",
+        "CallSid": "CA5f80a4fdbc745037e22e3648d602b573",
+        "To": "+12156525810",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "19446",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "NORTH WALES",
+        "CallStatus": "no-answer",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "NORTH WALES",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "PA",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+12156525810"
+      }
+    },
+    "batch_call_id": "btcal_8701kysxe2mge89bjxk25sx6ntbp",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Karen Katz",
+        "first_name": "Karen",
+        "email": "karen.katz2@merck.com",
+        "title": "Director, Global Biosafety Center of Excellence (CoE)",
+        "company_name": "Merck",
+        "industry": "pharmaceuticals",
+        "Linkedin": "http://www.linkedin.com/in/karen-katz-11475795",
+        "last_email_sent": "11th June",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "call_status": "failed",
+        "call_date": "30-07-2026",
+        "call_time": "01:03:10 AM",
+        "call_duration_secs": "0",
+        "conversation_id": "conv_3701kyqntmd8ftmsxqk8vc24e61n",
+        "failure_reason": "busy",
+        "sip_response_code": "603",
+        "source_filename": "conv_3701kyqntmd8ftmsxqk8vc24e61n__call_initiation_failure__20260729T193311187766.json"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      },
+      "tool_mock_overrides": {}
+    }
+  }
+}

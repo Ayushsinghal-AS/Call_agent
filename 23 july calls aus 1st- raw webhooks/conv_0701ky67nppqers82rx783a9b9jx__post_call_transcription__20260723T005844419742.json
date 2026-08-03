@@ -1,0 +1,1156 @@
+{
+  "type": "post_call_transcription",
+  "event_timestamp": 1784768323,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_product": "agent",
+    "status": "done",
+    "user_id": "+61417257903",
+    "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+    "version_id": "agtvrsn_5701ky2ydhmbf7g9ycmrzasqy1mg",
+    "metadata": {
+      "start_time_unix_secs": 1784768299,
+      "accepted_time_unix_secs": 1784768299,
+      "call_duration_secs": 21,
+      "cost": 319,
+      "deletion_settings": {
+        "deletion_time_unix_secs": null,
+        "deleted_logs_at_time_unix_secs": null,
+        "deleted_audio_at_time_unix_secs": null,
+        "deleted_transcript_at_time_unix_secs": null,
+        "delete_transcript_and_pii": false,
+        "delete_audio": false
+      },
+      "feedback": {
+        "type": null,
+        "overall_score": null,
+        "likes": 0,
+        "dislikes": 0,
+        "rating": null,
+        "comment": null
+      },
+      "authorization_method": "signed_url",
+      "charging": {
+        "dev_discount": false,
+        "is_burst": false,
+        "tier": "scale_2024_08_10",
+        "llm_usage": {
+          "irreversible_generation": {
+            "model_usage": {
+              "gemini-3.5-flash": {
+                "input": {
+                  "tokens": 15499,
+                  "price": 0.023248500000000002
+                },
+                "input_cache_read": {
+                  "tokens": 0,
+                  "price": 0.0
+                },
+                "input_cache_write": {
+                  "tokens": 0,
+                  "price": 0.0
+                },
+                "output_total": {
+                  "tokens": 46,
+                  "price": 0.000414
+                }
+              }
+            }
+          },
+          "initiated_generation": {
+            "model_usage": {
+              "gemini-3.5-flash": {
+                "input": {
+                  "tokens": 15499,
+                  "price": 0.023248500000000002
+                },
+                "input_cache_read": {
+                  "tokens": 0,
+                  "price": 0.0
+                },
+                "input_cache_write": {
+                  "tokens": 0,
+                  "price": 0.0
+                },
+                "output_total": {
+                  "tokens": 46,
+                  "price": 0.000414
+                }
+              }
+            }
+          }
+        },
+        "llm_price": 0.023662500000000003,
+        "llm_charge": 144,
+        "call_charge": 175,
+        "platform_charge": 175,
+        "platform_usage": {
+          "category_usage": {
+            "voice": {
+              "credits": 175,
+              "price": 0.028599479483788208,
+              "quantity": 0.3595559935473527
+            }
+          }
+        },
+        "platform_price": 0.028599479483788208,
+        "free_minutes_consumed": 0.0,
+        "free_llm_dollars_consumed": 0.0,
+        "tts_usage": {
+          "primary_tts_model": "eleven_flash_v2",
+          "total_audio_output_seconds": 10.734124999999999,
+          "total_characters": 169,
+          "per_voice_usage": [
+            {
+              "voice_id": "BuaKXS4Sv1Mccaw3flfU",
+              "audio_output_seconds": 10.734124999999999
+            }
+          ]
+        },
+        "asr_usage": {
+          "asr_model": "scribe_realtime",
+          "total_transcription_calls": 58,
+          "total_audio_input_seconds": 10.640000000000004
+        }
+      },
+      "phone_call": {
+        "direction": "outbound",
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+61417257903",
+        "type": "twilio",
+        "stream_sid": "MZ6f371a187252cb92edec8e7af808058e",
+        "call_sid": "CA4d5f91e69a7620b490ec329ada142dbd"
+      },
+      "batch_call": {
+        "batch_call_id": "btcal_5601ky5gv17dejkrftx32mh18sr7",
+        "batch_call_recipient_id": "rcpt_9001ky5gv1ahf0tbyqvarrttg07k"
+      },
+      "termination_reason": "Call ended by remote party",
+      "error": null,
+      "warnings": [],
+      "main_language": "en",
+      "rag_usage": null,
+      "text_only": false,
+      "features_usage": {
+        "language_detection": {
+          "enabled": true,
+          "used": false
+        },
+        "transfer_to_agent": {
+          "enabled": false,
+          "used": false
+        },
+        "transfer_to_number": {
+          "enabled": false,
+          "used": false
+        },
+        "multivoice": {
+          "enabled": false,
+          "used": false
+        },
+        "dtmf_tones": {
+          "enabled": false,
+          "used": false
+        },
+        "external_mcp_servers": {
+          "enabled": false,
+          "used": false
+        },
+        "pii_zrm_workspace": false,
+        "pii_zrm_agent": false,
+        "tool_dynamic_variable_updates": {
+          "enabled": false,
+          "used": false
+        },
+        "is_livekit": false,
+        "voicemail_detection": {
+          "enabled": true,
+          "used": false
+        },
+        "dtmf_input": {
+          "enabled": false,
+          "used": false
+        },
+        "workflow": {
+          "enabled": false,
+          "tool_node": {
+            "enabled": false,
+            "used": false
+          },
+          "standalone_agent_node": {
+            "enabled": false,
+            "used": false
+          },
+          "phone_number_node": {
+            "enabled": false,
+            "used": false
+          },
+          "end_node": {
+            "enabled": false,
+            "used": false
+          }
+        },
+        "agent_testing": {
+          "enabled": true,
+          "tests_ran_after_last_modification": false,
+          "tests_ran_in_last_7_days": false
+        },
+        "versioning": {
+          "enabled": true,
+          "used": false
+        },
+        "file_input": {
+          "enabled": false,
+          "used": false
+        }
+      },
+      "eleven_assistant": {
+        "is_eleven_assistant": false
+      },
+      "initiator_id": null,
+      "conversation_initiation_source": "twilio",
+      "conversation_initiation_source_version": null,
+      "timezone": "America/Chicago",
+      "async_metadata": null,
+      "whatsapp": null,
+      "sms": null,
+      "agent_created_from": "template",
+      "agent_last_updated_from": "ui",
+      "voice_rewards": [],
+      "cost_fiat": 0.05226197948378821
+    },
+    "analysis": {
+      "evaluation_criteria_results": {},
+      "data_collection_results": {
+        "call_outcome": {
+          "data_collection_id": "call_outcome",
+          "value": "no_answer_conversation",
+          "json_schema": {
+            "type": "string",
+            "description": "Classify the final outcome of the call as one of: \"booked\", \"declined\", \"rescheduled\", \"dnc_requested\", \"no_answer_conversation\", \"voicemail\", or \"undetermined\". Use \"booked\" only if a specific date/time was confirmed for the pilot scoping call. Use \"voicemail\" if the call was picked up by an automated system/recorded greeting rather than a live person. Use \"no_answer_conversation\" if a live person answered but no meaningful conversation took place (e.g. call dropped immediately, hung up before any exchange). Use \"Wrong Number\" if wrong person is reached. Use \"undetermined\" only if none of the above clearly apply.",
+            "enum": [
+              "declined",
+              "rescheduled",
+              "dnc_requested",
+              "no_answer_conversation",
+              "undetermined",
+              "voicemail",
+              "booked",
+              "Wrong Number"
+            ],
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "A live person answered and confirmed their identity, but the conversation ended before any meaningful exchange about the call's purpose could take place."
+        },
+        "meeting_booked": {
+          "data_collection_id": "meeting_booked",
+          "value": false,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead confirmed a specific date and time for the 2-week pilot scoping call with an automation consultant. False otherwise.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any mention of a 2-week pilot scoping call or the confirmation of a specific date and time for such a call."
+        },
+        "meeting_date": {
+          "data_collection_id": "meeting_date",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If a meeting was booked, extract the exact day/date the lead agreed to (as stated in conversation, e.g. \"next Tuesday\" or \"July 15\"). Leave blank if no meeting was booked.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any mention of a meeting being booked or a specific day/date for a meeting."
+        },
+        "meeting_time": {
+          "data_collection_id": "meeting_time",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If a meeting was booked, extract the exact time the lead agreed to. Leave blank if no meeting was booked.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any information about a meeting being booked or a specific time being agreed upon by the lead."
+        },
+        "email_confirmed": {
+          "data_collection_id": "email_confirmed",
+          "value": null,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead confirmed their email on file was correct for sending the invite. False if they provided a different/corrected email. Null if email was never discussed.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any discussion about the lead's email or an invite, so it's impossible to determine if the email on file was confirmed or corrected."
+        },
+        "corrected_email": {
+          "data_collection_id": "corrected_email",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If the lead provided a different email than the one on file, capture the corrected email address here. Leave blank if not applicable.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any mention of an email address, so a corrected email address cannot be extracted."
+        },
+        "reschedule_requested": {
+          "data_collection_id": "reschedule_requested",
+          "value": false,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead asked to be contacted at a different, specific time rather than continuing the call now.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The user did not ask to be contacted at a different, specific time; the agent asked \"Got a minute?\" and the user did not decline."
+        },
+        "reschedule_time": {
+          "data_collection_id": "reschedule_time",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If reschedule_requested is true, extract the day/time the lead suggested for a callback.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any request for rescheduling or any suggested day/time for a callback."
+        },
+        "call_summary": {
+          "data_collection_id": "call_summary",
+          "value": "Reached Joe, who confirmed his identity, but the call ended immediately after the agent asked if he had a minute, with no further engagement.",
+          "json_schema": {
+            "type": "string",
+            "description": "Write a 1-2 sentence plain-language summary of what happened on this call. Include: who was reached (the lead by name, or \"voicemail\" if it went to an automated system), how they reacted (interested, busy, declined, confused, etc.), and the end result of the call. Be specific and factual — do not speculate beyond what was said in the transcript.\n\nExamples:\n- \"Reached Ayodele, who engaged and asked to stay on the line, but the call was cut off before a meeting could be booked.\"\n- \"Went to voicemail — left a callback message referencing the Power Platform pilot.\"\n- \"Reached Adi, who no longer works at Targa Resources; call ended immediately.\"\n- \"Reached Priya, walked through the pitch, she raised pricing concerns which were addressed, and she booked a pilot call for Thursday at 2pm.\"",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The transcript shows the agent reached Joe, who confirmed his identity, and the call ended after the agent asked if he had a minute, without any further interaction or outcome."
+        },
+        "lead_intent": {
+          "data_collection_id": "lead_intent",
+          "value": "not_applicable",
+          "json_schema": {
+            "type": "string",
+            "description": "Classify the lead's underlying disposition toward the offer, based on what they expressed during the call — this is about their attitude, not the logistical outcome. Use \"high_interest\" if they were engaged, asked questions, or moved toward booking. Use \"conditional_interest\" if they showed interest but raised an objection (pricing, timing, already have a solution) that wasn't fully resolved. Use \"not_interested\" if they clearly declined or dismissed the offer. Use \"neutral_unclear\" if their attitude couldn't be determined from tone or content (e.g. too brief, distracted, non-committal). Use \"not_applicable\" if no real conversation occurred (voicemail, wrong number, immediate hangup).",
+            "enum": [
+              "high_interest",
+              "conditional_interest",
+              "not_interested",
+              "neutral_unclear",
+              "not_applicable"
+            ],
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "No offer was presented or discussed, as the conversation ended immediately after the agent introduced herself and asked if the user had a minute, making it impossible to determine the lead's disposition."
+        }
+      },
+      "evaluation_criteria_results_list": [],
+      "data_collection_results_list": [
+        {
+          "data_collection_id": "call_outcome",
+          "value": "no_answer_conversation",
+          "json_schema": {
+            "type": "string",
+            "description": "Classify the final outcome of the call as one of: \"booked\", \"declined\", \"rescheduled\", \"dnc_requested\", \"no_answer_conversation\", \"voicemail\", or \"undetermined\". Use \"booked\" only if a specific date/time was confirmed for the pilot scoping call. Use \"voicemail\" if the call was picked up by an automated system/recorded greeting rather than a live person. Use \"no_answer_conversation\" if a live person answered but no meaningful conversation took place (e.g. call dropped immediately, hung up before any exchange). Use \"Wrong Number\" if wrong person is reached. Use \"undetermined\" only if none of the above clearly apply.",
+            "enum": [
+              "declined",
+              "rescheduled",
+              "dnc_requested",
+              "no_answer_conversation",
+              "undetermined",
+              "voicemail",
+              "booked",
+              "Wrong Number"
+            ],
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "A live person answered and confirmed their identity, but the conversation ended before any meaningful exchange about the call's purpose could take place."
+        },
+        {
+          "data_collection_id": "meeting_booked",
+          "value": false,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead confirmed a specific date and time for the 2-week pilot scoping call with an automation consultant. False otherwise.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any mention of a 2-week pilot scoping call or the confirmation of a specific date and time for such a call."
+        },
+        {
+          "data_collection_id": "meeting_date",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If a meeting was booked, extract the exact day/date the lead agreed to (as stated in conversation, e.g. \"next Tuesday\" or \"July 15\"). Leave blank if no meeting was booked.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any mention of a meeting being booked or a specific day/date for a meeting."
+        },
+        {
+          "data_collection_id": "meeting_time",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If a meeting was booked, extract the exact time the lead agreed to. Leave blank if no meeting was booked.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any information about a meeting being booked or a specific time being agreed upon by the lead."
+        },
+        {
+          "data_collection_id": "email_confirmed",
+          "value": null,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead confirmed their email on file was correct for sending the invite. False if they provided a different/corrected email. Null if email was never discussed.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any discussion about the lead's email or an invite, so it's impossible to determine if the email on file was confirmed or corrected."
+        },
+        {
+          "data_collection_id": "corrected_email",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If the lead provided a different email than the one on file, capture the corrected email address here. Leave blank if not applicable.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any mention of an email address, so a corrected email address cannot be extracted."
+        },
+        {
+          "data_collection_id": "reschedule_requested",
+          "value": false,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead asked to be contacted at a different, specific time rather than continuing the call now.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The user did not ask to be contacted at a different, specific time; the agent asked \"Got a minute?\" and the user did not decline."
+        },
+        {
+          "data_collection_id": "reschedule_time",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If reschedule_requested is true, extract the day/time the lead suggested for a callback.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any request for rescheduling or any suggested day/time for a callback."
+        },
+        {
+          "data_collection_id": "call_summary",
+          "value": "Reached Joe, who confirmed his identity, but the call ended immediately after the agent asked if he had a minute, with no further engagement.",
+          "json_schema": {
+            "type": "string",
+            "description": "Write a 1-2 sentence plain-language summary of what happened on this call. Include: who was reached (the lead by name, or \"voicemail\" if it went to an automated system), how they reacted (interested, busy, declined, confused, etc.), and the end result of the call. Be specific and factual — do not speculate beyond what was said in the transcript.\n\nExamples:\n- \"Reached Ayodele, who engaged and asked to stay on the line, but the call was cut off before a meeting could be booked.\"\n- \"Went to voicemail — left a callback message referencing the Power Platform pilot.\"\n- \"Reached Adi, who no longer works at Targa Resources; call ended immediately.\"\n- \"Reached Priya, walked through the pitch, she raised pricing concerns which were addressed, and she booked a pilot call for Thursday at 2pm.\"",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The transcript shows the agent reached Joe, who confirmed his identity, and the call ended after the agent asked if he had a minute, without any further interaction or outcome."
+        },
+        {
+          "data_collection_id": "lead_intent",
+          "value": "not_applicable",
+          "json_schema": {
+            "type": "string",
+            "description": "Classify the lead's underlying disposition toward the offer, based on what they expressed during the call — this is about their attitude, not the logistical outcome. Use \"high_interest\" if they were engaged, asked questions, or moved toward booking. Use \"conditional_interest\" if they showed interest but raised an objection (pricing, timing, already have a solution) that wasn't fully resolved. Use \"not_interested\" if they clearly declined or dismissed the offer. Use \"neutral_unclear\" if their attitude couldn't be determined from tone or content (e.g. too brief, distracted, non-committal). Use \"not_applicable\" if no real conversation occurred (voicemail, wrong number, immediate hangup).",
+            "enum": [
+              "high_interest",
+              "conditional_interest",
+              "not_interested",
+              "neutral_unclear",
+              "not_applicable"
+            ],
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "No offer was presented or discussed, as the conversation ended immediately after the agent introduced herself and asked if the user had a minute, making it impossible to determine the lead's disposition."
+        }
+      ],
+      "call_successful": "success",
+      "call_success_score": null,
+      "transcript_summary": "The conversation begins with mutual greetings and a brief moment of overlapping speech. The agent, Christina, then confirms she is speaking with Joe and asks if he has a minute to talk.",
+      "call_summary_title": "Joe Identity Confirmation",
+      "scoped": [],
+      "sentiment_analysis": null
+    },
+    "visited_agents": [
+      {
+        "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+        "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9"
+      }
+    ],
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Joe Davids",
+        "first_name": "Joe",
+        "email": "joe@galuku.com",
+        "title": "Chief Executive Officer",
+        "company_name": "Galuku Pty Ltd",
+        "industry": "renewables & environment",
+        "Linkedin": "http://www.linkedin.com/in/joe-davids-43285177",
+        "last_email_sent": "9th July",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "system__agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+        "system__agent_turns": 5,
+        "system__current_agent_turns": 5,
+        "system__current_subagent_turns": 5,
+        "system__current_agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+        "system__conversation_id": "conv_0701ky67nppqers82rx783a9b9jx",
+        "system__call_duration_secs": 21,
+        "system__time_utc": "2026-07-23T00:58:40.798282+00:00",
+        "system__time": "Wednesday, 19:58 22 July 2026",
+        "system__timezone": "America/Chicago",
+        "system__is_text_only": false,
+        "system__channel": "twilio",
+        "system__caller_id": "+15013831225",
+        "system__called_number": "+61417257903",
+        "system__call_sid": "CA4d5f91e69a7620b490ec329ada142dbd",
+        "system__conversation_history": "{\"x-elevenlabs-history\": true, \"entries\": [{\"role\": \"agent\", \"message\": \"Hello\"}, {\"role\": \"user\", \"message\": \"I am.\"}, {\"role\": \"agent\", \"message\": \"Hi,...\"}, {\"role\": \"user\", \"message\": \"Hello?\"}, {\"role\": \"agent\", \"message\": \"Hey, sorry about...\"}, {\"role\": \"user\", \"message\": \"Sorry.\"}, {\"role\": \"agent\", \"message\": \"Oh, no worries at all! Hi, am I speaking with Joe?\"}, {\"role\": \"user\", \"message\": \"Yes.\"}, {\"role\": \"agent\", \"message\": \"Hey Joe, this is Christina. Got a minute?\"}]}",
+        "system__user_id": "+61417257903",
+        "system__initiator_id": null
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      },
+      "tool_mock_overrides": {}
+    },
+    "environment": "production",
+    "hiding_reason": null,
+    "smb_metadata": null,
+    "conversation_id": "conv_0701ky67nppqers82rx783a9b9jx",
+    "has_audio": true,
+    "has_user_audio": true,
+    "has_response_audio": true,
+    "has_auxiliary_audio": false,
+    "transcript": [
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_5701ky2ydhmbf7g9ycmrzasqy1mg"
+        },
+        "message": "Hello",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 0,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.0973977860994637
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 0.09959314577281475
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 1,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "I am.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 2,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.020614778622984886
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 26,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_5701ky2ydhmbf7g9ycmrzasqy1mg"
+        },
+        "message": "Hi,...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 5,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 0.8878941060975194
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.8025939404033124
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 0.8878834759816527
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.1101388637907803
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.3817892591916023
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 3864,
+                "price": 0.005796
+              },
+              "input_cache_read": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 8,
+                "price": 7.2e-05
+              }
+            }
+          }
+        },
+        "interrupted": true,
+        "ignored_as_backchannel": false,
+        "original_message": "Hi, am I speaking with Joe?",
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 26,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Hello?",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 5,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.020099668763577938
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 39,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_5701ky2ydhmbf7g9ycmrzasqy1mg"
+        },
+        "message": "Hey, sorry about...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 7,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 0.6836640760302544
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.6043395600281656
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 0.68365492625162
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.11700450396165252
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.4121194878816605
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 3868,
+                "price": 0.005802
+              },
+              "input_cache_read": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 12,
+                "price": 0.000108
+              }
+            }
+          }
+        },
+        "interrupted": true,
+        "ignored_as_backchannel": false,
+        "original_message": "Hey, sorry about that. Am I speaking with Joe?",
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 39,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Sorry.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 7,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.019593919161707163
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 50,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_5701ky2ydhmbf7g9ycmrzasqy1mg"
+        },
+        "message": "Oh, no worries at all! Hi, am I speaking with Joe?",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 9,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 0.8766401871107519
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.7591484729200602
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 0.876627896912396
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.1192169040441513
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.702443189200014
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 3875,
+                "price": 0.0058125
+              },
+              "input_cache_read": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 15,
+                "price": 0.000135
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 50,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Yes.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 13,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.019972919020801783
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 85,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_5701ky2ydhmbf7g9ycmrzasqy1mg"
+        },
+        "message": "Hey Joe, this is Christina. Got a minute?",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 14,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 0.871844136621803
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.8338527986779809
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 0.8718349267728627
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.11472034407779574
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.3409490987472237
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 3892,
+                "price": 0.005838
+              },
+              "input_cache_read": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 11,
+                "price": 9.9e-05
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 85,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      }
+    ],
+    "tag_ids": [],
+    "realtime_config_snapshots": null,
+    "otlp_traces": null
+  }
+}

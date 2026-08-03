@@ -1,0 +1,2852 @@
+{
+  "type": "post_call_transcription",
+  "event_timestamp": 1785354805,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_product": "agent",
+    "status": "done",
+    "user_id": "+18646565002",
+    "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+    "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392",
+    "metadata": {
+      "start_time_unix_secs": 1785354449,
+      "accepted_time_unix_secs": 1785354449,
+      "call_duration_secs": 350,
+      "cost": 4659,
+      "deletion_settings": {
+        "deletion_time_unix_secs": null,
+        "deleted_logs_at_time_unix_secs": null,
+        "deleted_audio_at_time_unix_secs": null,
+        "deleted_transcript_at_time_unix_secs": null,
+        "delete_transcript_and_pii": false,
+        "delete_audio": false
+      },
+      "feedback": {
+        "type": null,
+        "overall_score": null,
+        "likes": 0,
+        "dislikes": 0,
+        "rating": null,
+        "comment": null
+      },
+      "authorization_method": "signed_url",
+      "charging": {
+        "dev_discount": false,
+        "is_burst": false,
+        "tier": "scale_2024_08_10",
+        "llm_usage": {
+          "irreversible_generation": {
+            "model_usage": {
+              "gemini-3.5-flash": {
+                "input": {
+                  "tokens": 12149,
+                  "price": 0.018223499999999997
+                },
+                "input_cache_read": {
+                  "tokens": 46634,
+                  "price": 0.006995099999999999
+                },
+                "input_cache_write": {
+                  "tokens": 0,
+                  "price": 0.0
+                },
+                "output_total": {
+                  "tokens": 254,
+                  "price": 0.002286
+                }
+              }
+            }
+          },
+          "initiated_generation": {
+            "model_usage": {
+              "gemini-3.5-flash": {
+                "input": {
+                  "tokens": 186520,
+                  "price": 0.2797799999999999
+                },
+                "input_cache_read": {
+                  "tokens": 75516,
+                  "price": 0.0113274
+                },
+                "input_cache_write": {
+                  "tokens": 0,
+                  "price": 0.0
+                },
+                "output_total": {
+                  "tokens": 1266,
+                  "price": 0.011394
+                }
+              }
+            }
+          }
+        },
+        "llm_price": 0.3025013999999999,
+        "llm_charge": 1834,
+        "call_charge": 2825,
+        "platform_charge": 2825,
+        "platform_usage": {
+          "category_usage": {
+            "voice": {
+              "credits": 2825,
+              "price": 0.4641372662639971,
+              "quantity": 5.826465828299962
+            }
+          }
+        },
+        "platform_price": 0.4641372662639971,
+        "free_minutes_consumed": 0.0,
+        "free_llm_dollars_consumed": 0.0,
+        "tts_usage": {
+          "primary_tts_model": "eleven_flash_v2",
+          "total_audio_output_seconds": 14.250999999999998,
+          "total_characters": 241,
+          "per_voice_usage": [
+            {
+              "voice_id": "BuaKXS4Sv1Mccaw3flfU",
+              "audio_output_seconds": 14.250999999999998
+            }
+          ]
+        },
+        "asr_usage": {
+          "asr_model": "scribe_realtime",
+          "total_transcription_calls": 2087,
+          "total_audio_input_seconds": 339.31200000000825
+        }
+      },
+      "phone_call": {
+        "direction": "outbound",
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+18646565002",
+        "type": "twilio",
+        "stream_sid": "MZbc8f527038cd0a323360c7752c441b86",
+        "call_sid": "CAa38395206175513d25b8cc9075912e51"
+      },
+      "batch_call": {
+        "batch_call_id": "btcal_9001kyqd9pb8fgzr2k15mgmyhave",
+        "batch_call_recipient_id": "rcpt_9501kyqd9pd5fjvavwh09phfqqth"
+      },
+      "termination_reason": "Call ended by remote party",
+      "error": null,
+      "warnings": [],
+      "main_language": "en",
+      "rag_usage": null,
+      "text_only": false,
+      "features_usage": {
+        "language_detection": {
+          "enabled": true,
+          "used": false
+        },
+        "transfer_to_agent": {
+          "enabled": false,
+          "used": false
+        },
+        "transfer_to_number": {
+          "enabled": false,
+          "used": false
+        },
+        "multivoice": {
+          "enabled": false,
+          "used": false
+        },
+        "dtmf_tones": {
+          "enabled": true,
+          "used": true
+        },
+        "external_mcp_servers": {
+          "enabled": false,
+          "used": false
+        },
+        "pii_zrm_workspace": false,
+        "pii_zrm_agent": false,
+        "tool_dynamic_variable_updates": {
+          "enabled": false,
+          "used": false
+        },
+        "is_livekit": false,
+        "voicemail_detection": {
+          "enabled": true,
+          "used": false
+        },
+        "dtmf_input": {
+          "enabled": false,
+          "used": false
+        },
+        "workflow": {
+          "enabled": false,
+          "tool_node": {
+            "enabled": false,
+            "used": false
+          },
+          "standalone_agent_node": {
+            "enabled": false,
+            "used": false
+          },
+          "phone_number_node": {
+            "enabled": false,
+            "used": false
+          },
+          "end_node": {
+            "enabled": false,
+            "used": false
+          }
+        },
+        "agent_testing": {
+          "enabled": true,
+          "tests_ran_after_last_modification": false,
+          "tests_ran_in_last_7_days": false
+        },
+        "versioning": {
+          "enabled": true,
+          "used": false
+        },
+        "file_input": {
+          "enabled": false,
+          "used": false
+        }
+      },
+      "eleven_assistant": {
+        "is_eleven_assistant": false
+      },
+      "initiator_id": null,
+      "conversation_initiation_source": "twilio",
+      "conversation_initiation_source_version": null,
+      "timezone": "America/Chicago",
+      "async_metadata": null,
+      "whatsapp": null,
+      "sms": null,
+      "agent_created_from": "template",
+      "agent_last_updated_from": "ui",
+      "voice_rewards": [],
+      "cost_fiat": 0.766638666263997
+    },
+    "analysis": {
+      "evaluation_criteria_results": {},
+      "data_collection_results": {
+        "call_outcome": {
+          "data_collection_id": "call_outcome",
+          "value": "voicemail",
+          "json_schema": {
+            "type": "string",
+            "description": "Classify the final outcome of the call as one of: \"booked\", \"declined\", \"rescheduled\", \"dnc_requested\", \"no_answer_conversation\", \"voicemail\", or \"undetermined\". Use \"booked\" only if a specific date/time was confirmed for the pilot scoping call. Use \"voicemail\" if the call was picked up by an automated system/recorded greeting rather than a live person. Use \"no_answer_conversation\" if a live person answered but no meaningful conversation took place (e.g. call dropped immediately, hung up before any exchange). Use \"Wrong Number\" if wrong person is reached. Use \"undetermined\" only if none of the above clearly apply.",
+            "enum": [
+              "declined",
+              "rescheduled",
+              "dnc_requested",
+              "no_answer_conversation",
+              "undetermined",
+              "voicemail",
+              "booked",
+              "Wrong Number"
+            ],
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The call was answered by an automated system, the 'Cisco Unity Connection messaging system', which is classified as a voicemail according to the provided definitions."
+        },
+        "meeting_booked": {
+          "data_collection_id": "meeting_booked",
+          "value": false,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead confirmed a specific date and time for the 2-week pilot scoping call with an automation consultant. False otherwise.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The agent was unable to reach the intended contact, Jennifer, through the automated system or an operator, and therefore no discussion or confirmation of a pilot scoping call occurred."
+        },
+        "meeting_date": {
+          "data_collection_id": "meeting_date",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If a meeting was booked, extract the exact day/date the lead agreed to (as stated in conversation, e.g. \"next Tuesday\" or \"July 15\"). Leave blank if no meeting was booked.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "No meeting was booked in the conversation; the agent was unable to reach the intended contact and stated they would try again another time."
+        },
+        "meeting_time": {
+          "data_collection_id": "meeting_time",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If a meeting was booked, extract the exact time the lead agreed to. Leave blank if no meeting was booked.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The agent was unable to reach the intended contact or book a meeting, as indicated by the repeated failures to navigate the automated system and the agent's final statement about trying again another time."
+        },
+        "email_confirmed": {
+          "data_collection_id": "email_confirmed",
+          "value": null,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead confirmed their email on file was correct for sending the invite. False if they provided a different/corrected email. Null if email was never discussed.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation transcript does not contain any discussion about an email address, so it is impossible to determine if the lead confirmed their email or provided a different one."
+        },
+        "corrected_email": {
+          "data_collection_id": "corrected_email",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If the lead provided a different email than the one on file, capture the corrected email address here. Leave blank if not applicable.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation consists of the agent interacting with an automated phone system, and no email address was mentioned or provided by the automated system."
+        },
+        "reschedule_requested": {
+          "data_collection_id": "reschedule_requested",
+          "value": false,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead asked to be contacted at a different, specific time rather than continuing the call now.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The automated system, acting as the 'user' or 'lead' in this context, did not ask to be contacted at a different, specific time; instead, the agent decided to try again later due to system unavailability."
+        },
+        "reschedule_time": {
+          "data_collection_id": "reschedule_time",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If reschedule_requested is true, extract the day/time the lead suggested for a callback.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any suggestion from the lead for a specific day or time for a callback; the agent decides to try again \"another time\" without a specified schedule."
+        },
+        "call_summary": {
+          "data_collection_id": "call_summary",
+          "value": "The call went to an automated system. The agent attempted to reach Jennifer Goree through the directory but was unsuccessful, and the operator was unavailable with a full mailbox, leading to the call ending without reaching anyone.",
+          "json_schema": {
+            "type": "string",
+            "description": "Write a 1-2 sentence plain-language summary of what happened on this call. Include: who was reached (the lead by name, or \"voicemail\" if it went to an automated system), how they reacted (interested, busy, declined, confused, etc.), and the end result of the call. Be specific and factual — do not speculate beyond what was said in the transcript.\n\nExamples:\n- \"Reached Ayodele, who engaged and asked to stay on the line, but the call was cut off before a meeting could be booked.\"\n- \"Went to voicemail — left a callback message referencing the Power Platform pilot.\"\n- \"Reached Adi, who no longer works at Targa Resources; call ended immediately.\"\n- \"Reached Priya, walked through the pitch, she raised pricing concerns which were addressed, and she booked a pilot call for Thursday at 2pm.\"",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The transcript clearly shows the agent interacting with an automated system, failing to find Jennifer Goree in the directory, and being unable to reach an operator due to unavailability and a full mailbox, resulting in the call ending without contact."
+        },
+        "lead_intent": {
+          "data_collection_id": "lead_intent",
+          "value": "not_applicable",
+          "json_schema": {
+            "type": "string",
+            "description": "Classify the lead's underlying disposition toward the offer, based on what they expressed during the call — this is about their attitude, not the logistical outcome. Use \"high_interest\" if they were engaged, asked questions, or moved toward booking. Use \"conditional_interest\" if they showed interest but raised an objection (pricing, timing, already have a solution) that wasn't fully resolved. Use \"not_interested\" if they clearly declined or dismissed the offer. Use \"neutral_unclear\" if their attitude couldn't be determined from tone or content (e.g. too brief, distracted, non-committal). Use \"not_applicable\" if no real conversation occurred (voicemail, wrong number, immediate hangup).",
+            "enum": [
+              "high_interest",
+              "conditional_interest",
+              "not_interested",
+              "neutral_unclear",
+              "not_applicable"
+            ],
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The agent only interacted with an automated messaging system and was unable to connect with a human, meaning no real conversation about an offer occurred."
+        }
+      },
+      "evaluation_criteria_results_list": [],
+      "data_collection_results_list": [
+        {
+          "data_collection_id": "call_outcome",
+          "value": "voicemail",
+          "json_schema": {
+            "type": "string",
+            "description": "Classify the final outcome of the call as one of: \"booked\", \"declined\", \"rescheduled\", \"dnc_requested\", \"no_answer_conversation\", \"voicemail\", or \"undetermined\". Use \"booked\" only if a specific date/time was confirmed for the pilot scoping call. Use \"voicemail\" if the call was picked up by an automated system/recorded greeting rather than a live person. Use \"no_answer_conversation\" if a live person answered but no meaningful conversation took place (e.g. call dropped immediately, hung up before any exchange). Use \"Wrong Number\" if wrong person is reached. Use \"undetermined\" only if none of the above clearly apply.",
+            "enum": [
+              "declined",
+              "rescheduled",
+              "dnc_requested",
+              "no_answer_conversation",
+              "undetermined",
+              "voicemail",
+              "booked",
+              "Wrong Number"
+            ],
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The call was answered by an automated system, the 'Cisco Unity Connection messaging system', which is classified as a voicemail according to the provided definitions."
+        },
+        {
+          "data_collection_id": "meeting_booked",
+          "value": false,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead confirmed a specific date and time for the 2-week pilot scoping call with an automation consultant. False otherwise.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The agent was unable to reach the intended contact, Jennifer, through the automated system or an operator, and therefore no discussion or confirmation of a pilot scoping call occurred."
+        },
+        {
+          "data_collection_id": "meeting_date",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If a meeting was booked, extract the exact day/date the lead agreed to (as stated in conversation, e.g. \"next Tuesday\" or \"July 15\"). Leave blank if no meeting was booked.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "No meeting was booked in the conversation; the agent was unable to reach the intended contact and stated they would try again another time."
+        },
+        {
+          "data_collection_id": "meeting_time",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If a meeting was booked, extract the exact time the lead agreed to. Leave blank if no meeting was booked.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The agent was unable to reach the intended contact or book a meeting, as indicated by the repeated failures to navigate the automated system and the agent's final statement about trying again another time."
+        },
+        {
+          "data_collection_id": "email_confirmed",
+          "value": null,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead confirmed their email on file was correct for sending the invite. False if they provided a different/corrected email. Null if email was never discussed.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation transcript does not contain any discussion about an email address, so it is impossible to determine if the lead confirmed their email or provided a different one."
+        },
+        {
+          "data_collection_id": "corrected_email",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If the lead provided a different email than the one on file, capture the corrected email address here. Leave blank if not applicable.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation consists of the agent interacting with an automated phone system, and no email address was mentioned or provided by the automated system."
+        },
+        {
+          "data_collection_id": "reschedule_requested",
+          "value": false,
+          "json_schema": {
+            "type": "boolean",
+            "description": "True if the lead asked to be contacted at a different, specific time rather than continuing the call now.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The automated system, acting as the 'user' or 'lead' in this context, did not ask to be contacted at a different, specific time; instead, the agent decided to try again later due to system unavailability."
+        },
+        {
+          "data_collection_id": "reschedule_time",
+          "value": null,
+          "json_schema": {
+            "type": "string",
+            "description": "If reschedule_requested is true, extract the day/time the lead suggested for a callback.",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The conversation does not contain any suggestion from the lead for a specific day or time for a callback; the agent decides to try again \"another time\" without a specified schedule."
+        },
+        {
+          "data_collection_id": "call_summary",
+          "value": "The call went to an automated system. The agent attempted to reach Jennifer Goree through the directory but was unsuccessful, and the operator was unavailable with a full mailbox, leading to the call ending without reaching anyone.",
+          "json_schema": {
+            "type": "string",
+            "description": "Write a 1-2 sentence plain-language summary of what happened on this call. Include: who was reached (the lead by name, or \"voicemail\" if it went to an automated system), how they reacted (interested, busy, declined, confused, etc.), and the end result of the call. Be specific and factual — do not speculate beyond what was said in the transcript.\n\nExamples:\n- \"Reached Ayodele, who engaged and asked to stay on the line, but the call was cut off before a meeting could be booked.\"\n- \"Went to voicemail — left a callback message referencing the Power Platform pilot.\"\n- \"Reached Adi, who no longer works at Targa Resources; call ended immediately.\"\n- \"Reached Priya, walked through the pitch, she raised pricing concerns which were addressed, and she booked a pilot call for Thursday at 2pm.\"",
+            "enum": null,
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The transcript clearly shows the agent interacting with an automated system, failing to find Jennifer Goree in the directory, and being unable to reach an operator due to unavailability and a full mailbox, resulting in the call ending without contact."
+        },
+        {
+          "data_collection_id": "lead_intent",
+          "value": "not_applicable",
+          "json_schema": {
+            "type": "string",
+            "description": "Classify the lead's underlying disposition toward the offer, based on what they expressed during the call — this is about their attitude, not the logistical outcome. Use \"high_interest\" if they were engaged, asked questions, or moved toward booking. Use \"conditional_interest\" if they showed interest but raised an objection (pricing, timing, already have a solution) that wasn't fully resolved. Use \"not_interested\" if they clearly declined or dismissed the offer. Use \"neutral_unclear\" if their attitude couldn't be determined from tone or content (e.g. too brief, distracted, non-committal). Use \"not_applicable\" if no real conversation occurred (voicemail, wrong number, immediate hangup).",
+            "enum": [
+              "high_interest",
+              "conditional_interest",
+              "not_interested",
+              "neutral_unclear",
+              "not_applicable"
+            ],
+            "is_system_provided": false,
+            "dynamic_variable": "",
+            "allowed_values_dynamic_variable": "",
+            "constant_value": "",
+            "is_omitted": false
+          },
+          "rationale": "The agent only interacted with an automated messaging system and was unable to connect with a human, meaning no real conversation about an offer occurred."
+        }
+      ],
+      "call_successful": "success",
+      "call_success_score": null,
+      "transcript_summary": "The agent attempted to reach Jennifer Goree through an automated phone system. After navigating the directory, the agent tried spelling \"Goree\" and \"Jennifer\" using DTMF tones, but the system reported no matching names or provided irrelevant matches. The agent then tried to connect with an operator, but the system stated the operator was unavailable and their mailbox was full. The agent concluded the call, indicating they would try to reach Jennifer again later, while the automated system continued to loop.",
+      "call_summary_title": "Cisco Unity Call Failure",
+      "scoped": [],
+      "sentiment_analysis": null
+    },
+    "visited_agents": [
+      {
+        "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+        "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9"
+      }
+    ],
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Jennifer Goree",
+        "first_name": "Jennifer",
+        "email": "goree@clemson.edu",
+        "title": "Director of Healthy Campus; Sustainability Minor Instructor; Deputy Title IX COO",
+        "company_name": "Clemson University",
+        "industry": "higher education",
+        "Linkedin": "http://www.linkedin.com/in/jennifer-goree-3b680582",
+        "last_email_sent": "24th June",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "call_status": "connected",
+        "call_date": "28-07-2026",
+        "call_time": "01:10:20 AM",
+        "call_duration_secs": "48",
+        "conversation_id": "conv_9801kyjhd4jwecetpfkjkwbebghh",
+        "call_outcome": "no_answer_conversation",
+        "meeting_booked": "false",
+        "reschedule_requested": "false",
+        "lead_intent": "not_applicable",
+        "call_summary": "The agent attempted to reach Jennifer, but the person on the line did not respond to multiple prompts. The agent concluded it was a bad connection or the person was busy, and ended the call stating they would try again another time.",
+        "transcript_summary": "The agent initiated a call, attempting to speak with Jennifer. Despite multiple attempts to engage, the user provided no verbal response. Consequently, the agent concluded the call, stating they would try again later due to the lack of interaction.",
+        "call_summary_title": "No User Response",
+        "call_successful": "success",
+        "source_filename": "conv_9801kyjhd4jwecetpfkjkwbebghh__post_call_transcription__20260727T194020978728.json",
+        "system__agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+        "system__agent_turns": 9,
+        "system__current_agent_turns": 9,
+        "system__current_subagent_turns": 9,
+        "system__current_agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+        "system__conversation_id": "conv_2701kyqpn7tsfkd9wzxd8mmym284",
+        "system__call_duration_secs": 349,
+        "system__time_utc": "2026-07-29T19:53:19.008188+00:00",
+        "system__time": "Wednesday, 14:53 29 July 2026",
+        "system__timezone": "America/Chicago",
+        "system__is_text_only": false,
+        "system__channel": "twilio",
+        "system__caller_id": "+15013831225",
+        "system__called_number": "+18646565002",
+        "system__call_sid": "CAa38395206175513d25b8cc9075912e51",
+        "system__conversation_history": "{\"x-elevenlabs-history\": true, \"entries\": [{\"role\": \"agent\", \"message\": \"Hello...\"}, {\"role\": \"user\", \"message\": \"Cisco Unity Connection messaging system. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator.\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"play_keypad_touch_tone\", \"params_as_json\": {\"reason\": \"navigating the automated directory to reach Jennifer\", \"dtmf_tones\": \"4\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"play_keypad_touch_tone\", \"result_value\": \"{\\\"result_type\\\":\\\"play_dtmf_success\\\",\\\"status\\\":\\\"success\\\",\\\"dtmf_tones\\\":\\\"4\\\",\\\"reason\\\":\\\"navigating the automated directory to reach Jennifer\\\"}\"}]}, {\"role\": \"agent\", \"message\": \"Please...\"}, {\"role\": \"user\", \"message\": \"Spell the last and first name, then press pound. For Q, press seven. For Z, press nine. For help, press zero.\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"play_keypad_touch_tone\", \"params_as_json\": {\"reason\": \"spelling G-O-R-E-E for Jennifer Goree's last name\", \"dtmf_tones\": \"467339#\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"play_keypad_touch_tone\", \"result_value\": \"{\\\"result_type\\\":\\\"play_dtmf_success\\\",\\\"status\\\":\\\"success\\\",\\\"dtmf_tones\\\":\\\"467339#\\\",\\\"reason\\\":\\\"spelling G-O-R-E-E for Jennifer Goree's last name\\\"}\"}]}, {\"role\": \"agent\", \"message\": \"...\"}, {\"role\": \"user\", \"message\": \"No matching names. Try a different spelling.\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"play_keypad_touch_tone\", \"params_as_json\": {\"reason\": \"spelling G-O-R-E for Goree\", \"dtmf_tones\": \"46733#\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"play_keypad_touch_tone\", \"result_value\": \"{\\\"result_type\\\":\\\"play_dtmf_success\\\",\\\"status\\\":\\\"success\\\",\\\"dtmf_tones\\\":\\\"46733#\\\",\\\"reason\\\":\\\"spelling G-O-R-E for Goree\\\"}\"}]}, {\"role\": \"agent\", \"message\": \"...\"}, {\"role\": \"user\", \"message\": \"There are seven matching names. Select the name by number. For new search, press star for DJ Gordon at extension 8646566763, press one.\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"play_keypad_touch_tone\", \"params_as_json\": {\"dtmf_tones\": \"*\", \"reason\": \"starting a new search to try spelling the first name instead\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"play_keypad_touch_tone\", \"result_value\": \"{\\\"result_type\\\":\\\"play_dtmf_success\\\",\\\"status\\\":\\\"success\\\",\\\"dtmf_tones\\\":\\\"*\\\",\\\"reason\\\":\\\"starting a new search to try spelling the first name instead\\\"}\"}]}, {\"role\": \"user\", \"message\": \"Four, S. Spell the last and first name, then press pound. For Q, press seven. For Z, press nine. For help, press zero.\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"play_keypad_touch_tone\", \"params_as_json\": {\"dtmf_tones\": \"53664337#\", \"reason\": \"spelling J-E-N-N-I-F-E-R for Jennifer\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"play_keypad_touch_tone\", \"result_value\": \"{\\\"result_type\\\":\\\"play_dtmf_success\\\",\\\"status\\\":\\\"success\\\",\\\"dtmf_tones\\\":\\\"53664337#\\\",\\\"reason\\\":\\\"spelling J-E-N-N-I-F-E-R for Jennifer\\\"}\"}]}, {\"role\": \"agent\", \"message\": \"...\"}, {\"role\": \"user\", \"message\": \"No matching names. Try a different spelling.\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"play_keypad_touch_tone\", \"params_as_json\": {\"dtmf_tones\": \"0\", \"reason\": \"pressing zero for operator help to reach Jennifer Goree\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"play_keypad_touch_tone\", \"result_value\": \"{\\\"result_type\\\":\\\"play_dtmf_success\\\",\\\"status\\\":\\\"success\\\",\\\"dtmf_tones\\\":\\\"0\\\",\\\"reason\\\":\\\"pressing zero for operator help to reach Jennifer Goree\\\"}\"}]}, {\"role\": \"agent\", \"message\": \"...\"}, {\"role\": \"user\", \"message\": \"Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator.\"}, {\"role\": \"agent\", \"message\": \"No problem \\u2014 I'll try...\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"end_call\", \"params_as_json\": {\"reason\": \"Unable to reach Jennifer through the automated system, operator is unavailable, and mailbox is full.\", \"system__message_to_speak\": \"No problem \\u2014 I'll try Jennifer again another time. Thanks anyway!\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"end_call\", \"result_value\": \"Tool execution was abandoned due to user input\", \"is_error\": true}]}, {\"role\": \"user\", \"message\": \"Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator.\"}, {\"role\": \"agent\", \"message\": \"No problem \\u2014 I'll...\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"end_call\", \"params_as_json\": {\"reason\": \"Unable to reach Jennifer through the automated system, operator is unavailable, and mailbox is full.\", \"system__message_to_speak\": \"No problem \\u2014 I'll try Jennifer again another time. Thanks anyway!\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"end_call\", \"result_value\": \"Tool execution was abandoned due to user input\", \"is_error\": true}]}, {\"role\": \"user\", \"message\": \"Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator.\"}, {\"role\": \"agent\", \"message\": \"No problem \\u2014 I'll try Jennifer again another time. Thanks any...\"}, {\"role\": \"agent\", \"tool_requests\": [{\"tool_name\": \"end_call\", \"params_as_json\": {\"reason\": \"Unable to reach Jennifer through the automated system, operator is unavailable, and mailbox is full.\", \"system__message_to_speak\": \"No problem \\u2014 I'll try Jennifer again another time. Thanks anyway!\"}}]}, {\"role\": \"agent\", \"tool_results\": [{\"tool_name\": \"end_call\", \"result_value\": \"Tool execution was abandoned due to user input\", \"is_error\": true}]}, {\"role\": \"user\", \"message\": \"Sorry, the operator is not available.\"}]}",
+        "system__user_id": "+18646565002",
+        "system__initiator_id": null
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      },
+      "tool_mock_overrides": {}
+    },
+    "environment": "production",
+    "hiding_reason": null,
+    "smb_metadata": null,
+    "conversation_id": "conv_2701kyqpn7tsfkd9wzxd8mmym284",
+    "has_audio": true,
+    "has_user_audio": true,
+    "has_response_audio": true,
+    "has_auxiliary_audio": false,
+    "transcript": [
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "Hello...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 0,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.09484926900040591
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 0.0969858190001105
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.0
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 1,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Cisco Unity Connection messaging system. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 1,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.04362184899946442
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 81,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "play_keypad_touch_tone_bb04cd27d59043749f876f55d6c09a97",
+            "tool_name": "play_keypad_touch_tone",
+            "params_as_json": "{\"reason\": \"navigating the automated directory to reach Jennifer\", \"dtmf_tones\": \"4\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 13,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.8970824100033497
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.897508790003485
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 1605,
+                "price": 0.0024075
+              },
+              "input_cache_read": {
+                "tokens": 3953,
+                "price": 0.00059295
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 37,
+                "price": 0.000333
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 81,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "play_keypad_touch_tone_bb04cd27d59043749f876f55d6c09a97",
+            "tool_name": "play_keypad_touch_tone",
+            "result_value": "{\"result_type\":\"play_dtmf_success\",\"status\":\"success\",\"dtmf_tones\":\"4\",\"reason\":\"navigating the automated directory to reach Jennifer\"}",
+            "is_error": false,
+            "is_blocked": false,
+            "tool_has_been_called": true,
+            "tool_latency_secs": 0.0004581700050039217,
+            "error_type": "",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": {
+              "result_type": "play_dtmf_success",
+              "status": "success",
+              "dtmf_tones": "4",
+              "reason": "navigating the automated directory to reach Jennifer"
+            }
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 13,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 81,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "Please...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 15,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 1.01966879000247
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.8792449710017536
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 1.295071756998368
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.11813922800502041
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 2.409706947005354
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.192
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 1694,
+                "price": 0.002541
+              },
+              "input_cache_read": {
+                "tokens": 3937,
+                "price": 0.0005905499999999999
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 18,
+                "price": 0.000162
+              }
+            }
+          }
+        },
+        "interrupted": true,
+        "ignored_as_backchannel": false,
+        "original_message": "Please enter the first few letters of the person's last name, then press pound.",
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 81,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Spell the last and first name, then press pound. For Q, press seven. For Z, press nine. For help, press zero.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 15,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.020437909006432164
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 146,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "play_keypad_touch_tone_4cda843f48e14e0081fbf11498350b1c",
+            "tool_name": "play_keypad_touch_tone",
+            "params_as_json": "{\"reason\": \"spelling G-O-R-E-E for Jennifer Goree's last name\", \"dtmf_tones\": \"467339#\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 24,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 1.1348551290066098
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 1.1353492490015924
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 1734,
+                "price": 0.002601
+              },
+              "input_cache_read": {
+                "tokens": 3928,
+                "price": 0.0005891999999999999
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 54,
+                "price": 0.000486
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 146,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "play_keypad_touch_tone_4cda843f48e14e0081fbf11498350b1c",
+            "tool_name": "play_keypad_touch_tone",
+            "result_value": "{\"result_type\":\"play_dtmf_success\",\"status\":\"success\",\"dtmf_tones\":\"467339#\",\"reason\":\"spelling G-O-R-E-E for Jennifer Goree's last name\"}",
+            "is_error": false,
+            "is_blocked": false,
+            "tool_has_been_called": true,
+            "tool_latency_secs": 0.00045784999383613467,
+            "error_type": "",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": {
+              "result_type": "play_dtmf_success",
+              "status": "success",
+              "dtmf_tones": "467339#",
+              "reason": "spelling G-O-R-E-E for Jennifer Goree's last name"
+            }
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 24,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 146,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 25,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 1.1316152179933852
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.9262645599956159
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 1.1316051079993485
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.11702072899788618
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 2.7954047939997397
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.288
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 1855,
+                "price": 0.0027825
+              },
+              "input_cache_read": {
+                "tokens": 3914,
+                "price": 0.0005871
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 1,
+                "price": 9e-06
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 146,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "No matching names. Try a different spelling.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 26,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.04623495000123512
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 181,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "play_keypad_touch_tone_2aac935cd1a443949336a5422a344e7d",
+            "tool_name": "play_keypad_touch_tone",
+            "params_as_json": "{\"reason\": \"spelling G-O-R-E for Goree\", \"dtmf_tones\": \"46733#\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 29,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.9342370599988499
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.93473590999929
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 1873,
+                "price": 0.0028095
+              },
+              "input_cache_read": {
+                "tokens": 3906,
+                "price": 0.0005859
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 46,
+                "price": 0.000414
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 181,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "play_keypad_touch_tone_2aac935cd1a443949336a5422a344e7d",
+            "tool_name": "play_keypad_touch_tone",
+            "result_value": "{\"result_type\":\"play_dtmf_success\",\"status\":\"success\",\"dtmf_tones\":\"46733#\",\"reason\":\"spelling G-O-R-E for Goree\"}",
+            "is_error": false,
+            "is_blocked": false,
+            "tool_has_been_called": true,
+            "tool_latency_secs": 0.0005159299980732612,
+            "error_type": "",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": {
+              "result_type": "play_dtmf_success",
+              "status": "success",
+              "dtmf_tones": "46733#",
+              "reason": "spelling G-O-R-E for Goree"
+            }
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 29,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 181,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 30,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 0.8704969919999712
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.851204221995431
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 0.8704887019994203
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.11769546900177374
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 2.2370281390003512
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.192
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 1978,
+                "price": 0.002967
+              },
+              "input_cache_read": {
+                "tokens": 3892,
+                "price": 0.0005838
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 1,
+                "price": 9e-06
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 181,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "There are seven matching names. Select the name by number. For new search, press star for DJ Gordon at extension 8646566763, press one.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 31,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.09019135999551509
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 306,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "play_keypad_touch_tone_7cd34ebe61cc4bdfb06659c8e526703f",
+            "tool_name": "play_keypad_touch_tone",
+            "params_as_json": "{\"dtmf_tones\": \"*\", \"reason\": \"starting a new search to try spelling the first name instead\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 50,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.8500245620016358
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.8504257220047293
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 82,
+                "price": 0.000123
+              },
+              "input_cache_read": {
+                "tokens": 5827,
+                "price": 0.0008740499999999999
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 40,
+                "price": 0.00036
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 306,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "play_keypad_touch_tone_7cd34ebe61cc4bdfb06659c8e526703f",
+            "tool_name": "play_keypad_touch_tone",
+            "result_value": "{\"result_type\":\"play_dtmf_success\",\"status\":\"success\",\"dtmf_tones\":\"*\",\"reason\":\"starting a new search to try spelling the first name instead\"}",
+            "is_error": false,
+            "is_blocked": false,
+            "tool_has_been_called": true,
+            "tool_latency_secs": 0.0004615299985744059,
+            "error_type": "",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": {
+              "result_type": "play_dtmf_success",
+              "status": "success",
+              "dtmf_tones": "*",
+              "reason": "starting a new search to try spelling the first name instead"
+            }
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 50,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 306,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Four, S. Spell the last and first name, then press pound. For Q, press seven. For Z, press nine. For help, press zero.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 50,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.10335585899883881
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 371,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "play_keypad_touch_tone_c7bb0817f0b240cbb07cdb06aaeb0d11",
+            "tool_name": "play_keypad_touch_tone",
+            "params_as_json": "{\"dtmf_tones\": \"53664337#\", \"reason\": \"spelling J-E-N-N-I-F-E-R for Jennifer\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 60,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.9674319600017043
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.9679074900050182
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 221,
+                "price": 0.0003315
+              },
+              "input_cache_read": {
+                "tokens": 5800,
+                "price": 0.00087
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 56,
+                "price": 0.000504
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 371,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "play_keypad_touch_tone_c7bb0817f0b240cbb07cdb06aaeb0d11",
+            "tool_name": "play_keypad_touch_tone",
+            "result_value": "{\"result_type\":\"play_dtmf_success\",\"status\":\"success\",\"dtmf_tones\":\"53664337#\",\"reason\":\"spelling J-E-N-N-I-F-E-R for Jennifer\"}",
+            "is_error": false,
+            "is_blocked": false,
+            "tool_has_been_called": true,
+            "tool_latency_secs": 0.00046832000225549564,
+            "error_type": "",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": {
+              "result_type": "play_dtmf_success",
+              "status": "success",
+              "dtmf_tones": "53664337#",
+              "reason": "spelling J-E-N-N-I-F-E-R for Jennifer"
+            }
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 60,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 371,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 61,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 0.9356788910008618
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.8828612210054416
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 0.935669771002722
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.11599340900284005
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 2.519858068001049
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.32
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 350,
+                "price": 0.000525
+              },
+              "input_cache_read": {
+                "tokens": 5782,
+                "price": 0.0008673
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 1,
+                "price": 9e-06
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 371,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "No matching names. Try a different spelling.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 62,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.0645720699976664
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 408,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "play_keypad_touch_tone_2a88819acb55423bb6b270ad8ad517e3",
+            "tool_name": "play_keypad_touch_tone",
+            "params_as_json": "{\"dtmf_tones\": \"0\", \"reason\": \"pressing zero for operator help to reach Jennifer Goree\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 66,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.8385791109976708
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.8390911309979856
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 372,
+                "price": 0.000558
+              },
+              "input_cache_read": {
+                "tokens": 5770,
+                "price": 0.0008655
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 39,
+                "price": 0.000351
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 408,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "play_keypad_touch_tone_2a88819acb55423bb6b270ad8ad517e3",
+            "tool_name": "play_keypad_touch_tone",
+            "result_value": "{\"result_type\":\"play_dtmf_success\",\"status\":\"success\",\"dtmf_tones\":\"0\",\"reason\":\"pressing zero for operator help to reach Jennifer Goree\"}",
+            "is_error": false,
+            "is_blocked": false,
+            "tool_has_been_called": true,
+            "tool_latency_secs": 0.0004285000031813979,
+            "error_type": "",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": {
+              "result_type": "play_dtmf_success",
+              "status": "success",
+              "dtmf_tones": "0",
+              "reason": "pressing zero for operator help to reach Jennifer Goree"
+            }
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 66,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 408,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 67,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 1.1512839880015235
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.9936007099968265
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 1.1512702479958534
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.1283374089980498
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 2.5931552360047934
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.288
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 467,
+                "price": 0.0007005
+              },
+              "input_cache_read": {
+                "tokens": 5752,
+                "price": 0.0008627999999999999
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 1,
+                "price": 9e-06
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [
+          {
+            "summary": null,
+            "provider_redact": false
+          }
+        ],
+        "source_medium": null,
+        "source_event_id": 408,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 71,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.06554089900600957
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 573,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "No problem — I'll try...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 92,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.958359490003204
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.9589305800036527
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.12125025899877073
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.3981565280026407
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.224
+            },
+            "convai_turn_asr_latency": {
+              "elapsed_time": 0.06554089900600957
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": true,
+        "ignored_as_backchannel": false,
+        "original_message": "No problem — I'll try Jennifer again another time. Thanks anyway!",
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 573,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "end_call_7288dcac75ae4ae78f79a1deb457f247",
+            "tool_name": "end_call",
+            "params_as_json": "{\"reason\": \"Unable to reach Jennifer through the automated system, operator is unavailable, and mailbox is full.\", \"system__message_to_speak\": \"No problem \\u2014 I'll try Jennifer again another time. Thanks anyway!\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 93,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.958359490003204
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.9589305800036527
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.12125025899877073
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.3981565280026407
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.224
+            },
+            "convai_turn_asr_latency": {
+              "elapsed_time": 0.06554089900600957
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 6282,
+                "price": 0.009423
+              },
+              "input_cache_read": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 59,
+                "price": 0.000531
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 573,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "end_call_7288dcac75ae4ae78f79a1deb457f247",
+            "tool_name": "end_call",
+            "result_value": "Tool execution was abandoned due to user input",
+            "is_error": true,
+            "is_blocked": false,
+            "tool_has_been_called": false,
+            "tool_latency_secs": 0.0,
+            "error_type": "unknown",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": null
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 97,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 573,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 94,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.07334675000311108
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 713,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "No problem — I'll...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 115,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 1.1340075179978157
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 1.0014487790031126
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 1.1339988980034832
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.110568208998302
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.5999799760017195
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.256
+            },
+            "convai_turn_asr_latency": {
+              "elapsed_time": 0.07334675000311108
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": true,
+        "ignored_as_backchannel": false,
+        "original_message": "No problem — I'll try...",
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 713,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "end_call_50ce4e083bb14c63ac70336cc8c65611",
+            "tool_name": "end_call",
+            "params_as_json": "{\"reason\": \"Unable to reach Jennifer through the automated system, operator is unavailable, and mailbox is full.\", \"system__message_to_speak\": \"No problem \\u2014 I'll try Jennifer again another time. Thanks anyway!\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 115,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 1.1340075179978157
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 1.0014487790031126
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.12517045899585355
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 1.1339988980034832
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.110568208998302
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.5999799760017195
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.256
+            },
+            "convai_turn_asr_latency": {
+              "elapsed_time": 0.07334675000311108
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 694,
+                "price": 0.001041
+              },
+              "input_cache_read": {
+                "tokens": 5722,
+                "price": 0.0008583
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 67,
+                "price": 0.000603
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 713,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "end_call_50ce4e083bb14c63ac70336cc8c65611",
+            "tool_name": "end_call",
+            "result_value": "Tool execution was abandoned due to user input",
+            "is_error": true,
+            "is_blocked": false,
+            "tool_has_been_called": false,
+            "tool_latency_secs": 0.0,
+            "error_type": "unknown",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": null
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 117,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 713,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 116,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_asr_trailing_service_latency": {
+              "elapsed_time": 0.05620541000098456
+            }
+          },
+          "convai_asr_provider": "Scribe v2 Realtime",
+          "convai_tts_model": null,
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": "audio",
+        "source_event_id": 853,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": "No problem — I'll try Jennifer again another time. Thanks any...",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 138,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 0.9392940300022019
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.7924576219957089
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 0.9392861300002551
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.12303605900524417
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.4628189290018054
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.32
+            },
+            "convai_turn_asr_latency": {
+              "elapsed_time": 0.05620541000098456
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": true,
+        "ignored_as_backchannel": false,
+        "original_message": "No problem — I'll try Jennifer again another time. Thanks anyway!",
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 853,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [
+          {
+            "type": "system",
+            "request_id": "end_call_8bb8ca146a724ed292fd414ab557716f",
+            "tool_name": "end_call",
+            "params_as_json": "{\"reason\": \"Unable to reach Jennifer through the automated system, operator is unavailable, and mailbox is full.\", \"system__message_to_speak\": \"No problem \\u2014 I'll try Jennifer again another time. Thanks anyway!\"}",
+            "tool_has_been_called": true,
+            "tool_details": null
+          }
+        ],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 138,
+        "conversation_turn_metrics": {
+          "metrics": {
+            "convai_llm_service_ttf_sentence": {
+              "elapsed_time": 0.9392940300022019
+            },
+            "convai_llm_service_ttfb": {
+              "elapsed_time": 0.7924576219957089
+            },
+            "convai_llm_tool_request_generation_latency": {
+              "elapsed_time": 0.24014406799688004
+            },
+            "convai_llm_service_tt_last_sentence": {
+              "elapsed_time": 0.9392861300002551
+            },
+            "convai_tts_service_ttfb": {
+              "elapsed_time": 0.12303605900524417
+            },
+            "convai_ttf_audio_since_silence": {
+              "elapsed_time": 1.4628189290018054
+            },
+            "convai_turn_silence_before_initiation": {
+              "elapsed_time": 0.32
+            },
+            "convai_turn_asr_latency": {
+              "elapsed_time": 0.05620541000098456
+            }
+          },
+          "convai_asr_provider": null,
+          "convai_tts_model": "eleven_flash_v2",
+          "convai_tts_cascade": null
+        },
+        "rag_retrieval_info": null,
+        "llm_usage": {
+          "model_usage": {
+            "gemini-3.5-flash": {
+              "input": {
+                "tokens": 849,
+                "price": 0.0012735
+              },
+              "input_cache_read": {
+                "tokens": 5700,
+                "price": 0.000855
+              },
+              "input_cache_write": {
+                "tokens": 0,
+                "price": 0.0
+              },
+              "output_total": {
+                "tokens": 74,
+                "price": 0.000666
+              }
+            }
+          }
+        },
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 853,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": true
+      },
+      {
+        "role": "agent",
+        "agent_metadata": {
+          "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+          "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+          "workflow_node_id": null,
+          "version_id": "agtvrsn_1901ky6tkjt3eazajwjp0e1mt392"
+        },
+        "message": null,
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [
+          {
+            "request_id": "end_call_8bb8ca146a724ed292fd414ab557716f",
+            "tool_name": "end_call",
+            "result_value": "Tool execution was abandoned due to user input",
+            "is_error": true,
+            "is_blocked": false,
+            "tool_has_been_called": false,
+            "tool_latency_secs": 0.0,
+            "error_type": "unknown",
+            "raw_error_message": "",
+            "dynamic_variable_updates": [],
+            "type": "system",
+            "result": null
+          }
+        ],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 142,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 853,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      },
+      {
+        "role": "user",
+        "agent_metadata": null,
+        "message": "Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator. Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tonetelephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator. Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator. Sorry, the operator is not available.You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator. Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time.For a directory of extensions, press four. Otherwise, please hold for an operator. Sorry, the operator is not available. You cannot record a message for operator. This mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator. Sorry, the operator is not available. You cannot record a message for...Operator, this mailbox is full. Hello, Cisco Unity Connection Messaging System. From a touch-tone telephone, you may dial an extension at any time. For a directory of extensions, press four. Otherwise, please hold for an operator. Sorry, the operator is not available. Record your message at the tone. When you are finished, hang up or press pound for more options. To send this message, press pound or hang up. Toplay it, three. To re-record it, four. To add to it, five. To discard it, six. To send this message, press pound or hang up. To play it, three. To re-record it, four. To add to it, five. To discard it, six. If you would like to try an extension, you may do so now. Goodbye.",
+        "multivoice_message": null,
+        "tool_calls": [],
+        "tool_results": [],
+        "feedback": null,
+        "llm_override": null,
+        "time_in_call_secs": 139,
+        "conversation_turn_metrics": null,
+        "rag_retrieval_info": null,
+        "llm_usage": null,
+        "interrupted": false,
+        "ignored_as_backchannel": false,
+        "original_message": null,
+        "reasoning": [],
+        "source_medium": null,
+        "source_event_id": 2176,
+        "used_static_kb_document_ids": [],
+        "analysis": null,
+        "user_identifier": null,
+        "id": null,
+        "file_input": null,
+        "contextual_update_info": null,
+        "config_snapshot_id": null,
+        "reasoned": false
+      }
+    ],
+    "tag_ids": [],
+    "realtime_config_snapshots": null,
+    "otlp_traces": null
+  }
+}

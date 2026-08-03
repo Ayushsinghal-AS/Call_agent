@@ -1,0 +1,99 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1784052125,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_6101kxgwp30peagtz26c0gk4cdc1",
+    "user_id": "+17046890720",
+    "failure_reason": "busy",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+17046890720",
+        "ToState": "NC",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Tue, 14 Jul 2026 18:02:05 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "603",
+        "CallerState": "AR",
+        "ToZip": "28056",
+        "SequenceNumber": "1",
+        "CallSid": "CA87edb391142f3d44d6f276da180386a2",
+        "To": "+17046890720",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "28056",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "GASTONIA",
+        "CallStatus": "busy",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "GASTONIA",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "NC",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+17046890720"
+      }
+    },
+    "batch_call_id": "btcal_3501kxgq9tsbfwk9rhgyrxgz43rv",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Allen Kim",
+        "first_name": "Allen",
+        "email": "akim@chsnc.org",
+        "title": "Chief Technology Officer",
+        "company_name": "Children's Home Society of North Carolina",
+        "industry": "individual & family services",
+        "Linkedin": "http://www.linkedin.com/in/allen-kim-11a8461",
+        "last_email_sent": "6/11/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "Status": "No answer"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

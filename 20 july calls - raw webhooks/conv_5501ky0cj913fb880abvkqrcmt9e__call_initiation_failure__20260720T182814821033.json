@@ -1,0 +1,98 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1784572094,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_5501ky0cj913fb880abvkqrcmt9e",
+    "user_id": "+18329691740",
+    "failure_reason": "busy",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+18329691740",
+        "ToState": "TX",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Mon, 20 Jul 2026 18:28:14 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "603",
+        "CallerState": "AR",
+        "ToZip": "77097",
+        "SequenceNumber": "1",
+        "CallSid": "CA1737851e94fcc10b9f0234944d28fe37",
+        "To": "+18329691740",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "77097",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "HOUSTON",
+        "CallStatus": "busy",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "HOUSTON",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "TX",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+18329691740"
+      }
+    },
+    "batch_call_id": "btcal_8701ky04w70vecgr35mnfmta2ss4",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "John Maio",
+        "first_name": "John",
+        "email": "john_maio@csx.com",
+        "title": "Assistant Vice President, Enterprise Data & Analytics",
+        "company_name": "CSX",
+        "industry": "transportation/trucking/railroad",
+        "Linkedin": "http://www.linkedin.com/in/john-maio-417b6b",
+        "last_email_sent": "6/25/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

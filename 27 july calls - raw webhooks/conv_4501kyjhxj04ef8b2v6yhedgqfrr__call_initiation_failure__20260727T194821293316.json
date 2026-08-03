@@ -1,0 +1,113 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1785181701,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_4501kyjhxj04ef8b2v6yhedgqfrr",
+    "user_id": "+16018264941",
+    "failure_reason": "no-answer",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+16018264941",
+        "ToState": "MS",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Mon, 27 Jul 2026 19:48:20 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "480",
+        "CallerState": "AR",
+        "ToZip": "39047",
+        "SequenceNumber": "2",
+        "CallSid": "CA70a9943e5d411bb491282b47da8abda2",
+        "To": "+16018264941",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "39047",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "JACKSON",
+        "CallStatus": "no-answer",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "JACKSON",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "MS",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+16018264941"
+      }
+    },
+    "batch_call_id": "btcal_1801kyjadss3f1fbm9a20s4hr2qq",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Jay Nabors",
+        "first_name": "Jay",
+        "email": "jay.nabors@motion.com",
+        "title": "IT Manager - Software Development",
+        "company_name": "Motion",
+        "industry": "machinery",
+        "Linkedin": "http://www.linkedin.com/in/jaynabors",
+        "last_email_sent": "24th June",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "call_status": "connected",
+        "call_date": "22-07-2026",
+        "call_time": "12:11:45 AM",
+        "call_duration_secs": "63",
+        "conversation_id": "conv_7101ky2zn3jsehgrjx61afad7q3x",
+        "call_outcome": "voicemail",
+        "meeting_booked": "false",
+        "reschedule_requested": "false",
+        "lead_intent": "not_applicable",
+        "call_summary": "The call went to voicemail. The agent left a message referencing the Power Platform pilot and an email sent on June 24th.",
+        "transcript_summary": "The agent, Christina from Span-Idea, called to speak with Jay regarding a Power Platform trial email sent on June 24th, offering a 2-week free automation pilot. Jay was unavailable, so Christina left a voicemail inviting Jay to call back or reply to the email.",
+        "call_summary_title": "Power Platform Voicemail",
+        "call_successful": "success",
+        "source_filename": "conv_7101ky2zn3jsehgrjx61afad7q3x__post_call_transcription__20260721T184146871094.json"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      },
+      "tool_mock_overrides": {}
+    }
+  }
+}

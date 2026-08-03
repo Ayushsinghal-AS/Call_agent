@@ -1,0 +1,100 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1784575875,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_8501ky0g4vjjeb7s5qrf9tchcg24",
+    "user_id": "+15857714105",
+    "failure_reason": "unknown",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+15857714105",
+        "ToState": "NY",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Mon, 20 Jul 2026 19:31:15 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "404",
+        "CallerState": "AR",
+        "ToZip": "14649",
+        "SequenceNumber": "2",
+        "CallSid": "CA09fdf4ec5dab17bba52e3870a98775d3",
+        "To": "+15857714105",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "14649",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "ROCHESTER",
+        "CallStatus": "failed",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "ROCHESTER",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "NY",
+        "ErrorCode": "13224",
+        "FromZip": "71653",
+        "ErrorMessage": "invalid phone number ",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+15857714105"
+      }
+    },
+    "batch_call_id": "btcal_8701ky04w70vecgr35mnfmta2ss4",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "David Stowell",
+        "first_name": "David",
+        "email": "david.stowell@avangrid.com",
+        "title": "Lead Supervisor - Telecom Field Ops",
+        "company_name": "Avangrid",
+        "industry": "utilities",
+        "Linkedin": "http://www.linkedin.com/in/david-stowell-aa1a5854",
+        "last_email_sent": "6/18/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

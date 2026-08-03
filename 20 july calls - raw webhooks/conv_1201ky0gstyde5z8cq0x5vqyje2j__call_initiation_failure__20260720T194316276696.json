@@ -1,0 +1,98 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1784576595,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_1201ky0gstyde5z8cq0x5vqyje2j",
+    "user_id": "+14105436048",
+    "failure_reason": "no-answer",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+14105436048",
+        "ToState": "MD",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Mon, 20 Jul 2026 19:43:15 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "487",
+        "CallerState": "AR",
+        "ToZip": "21822",
+        "SequenceNumber": "1",
+        "CallSid": "CA48bd43d8297b3f2376bd295430b954d9",
+        "To": "+14105436048",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "21822",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "SALISBURY",
+        "CallStatus": "no-answer",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "SALISBURY",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "MD",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+14105436048"
+      }
+    },
+    "batch_call_id": "btcal_8701ky04w70vecgr35mnfmta2ss4",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Greg Tull",
+        "first_name": "Greg",
+        "email": "jgtull@salisbury.edu",
+        "title": "Associate Director of Technology Business Services",
+        "company_name": "Salisbury University",
+        "industry": "higher education",
+        "Linkedin": "http://www.linkedin.com/in/greg-tull-a8817b105",
+        "last_email_sent": "6/22/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

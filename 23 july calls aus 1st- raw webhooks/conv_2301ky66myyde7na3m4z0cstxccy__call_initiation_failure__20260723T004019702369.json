@@ -1,0 +1,100 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1784767219,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_2301ky66myyde7na3m4z0cstxccy",
+    "user_id": "+61288146688",
+    "failure_reason": "unknown",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+61288146688",
+        "ToState": "Blacktown",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Thu, 23 Jul 2026 00:40:19 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "404",
+        "CallerState": "AR",
+        "ToZip": "",
+        "SequenceNumber": "1",
+        "CallSid": "CA5f6a619b2be2bfe17020e40eb4fb020f",
+        "To": "+61288146688",
+        "CallerZip": "71653",
+        "ToCountry": "AU",
+        "CalledZip": "",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "",
+        "CallStatus": "failed",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "AU",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "Blacktown",
+        "ErrorCode": "13224",
+        "FromZip": "71653",
+        "ErrorMessage": "invalid phone number ",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+61288146688"
+      }
+    },
+    "batch_call_id": "btcal_5601ky5gv17dejkrftx32mh18sr7",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "James Mardigian",
+        "first_name": "James",
+        "email": "james@headsetsolutions.com.au",
+        "title": "Chief Executive Officer",
+        "company_name": "Headset Solutions Pty Ltd",
+        "Linkedin": "http://www.linkedin.com/in/james-mardigian-83a48519",
+        "last_email_sent": "13th July",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      },
+      "tool_mock_overrides": {}
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1783623792,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_1801kx445s6aeggb2fb40sdkt2fm",
+    "user_id": "16364260489",
+    "failure_reason": "no-answer",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+16364260489",
+        "ToState": "MO",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Thu, 09 Jul 2026 19:03:12 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "480",
+        "CallerState": "AR",
+        "ToZip": "63373",
+        "SequenceNumber": "2",
+        "CallSid": "CA483cd8071180143b0d2d025de39d2490",
+        "To": "+16364260489",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "63373",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "PORTAGE DES SIOUX",
+        "CallStatus": "no-answer",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "PORTAGE DES SIOUX",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "MO",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "16364260489"
+      }
+    },
+    "batch_call_id": "btcal_7301kx3zex5dfcprn1d1tgr2rj6x",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": null,
+        "conversation": null,
+        "agent": null
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "company_name": "Avangrid",
+        "title": "IT Operations Leader",
+        "email": "ajay.mishra@avangrid.com",
+        "last_email_sent": "6/10/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "first_name": "Ajay"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "type": "post_call_transcription",
+  "event_timestamp": 1784764946,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_product": "agent",
+    "status": "done",
+    "user_id": "+61414724947",
+    "branch_id": "agtbrch_1601kwef0mjnfbjbtnnpp5exvfh9",
+    "version_id": "agtvrsn_5701ky2ydhmbf7g9ycmrzasqy1mg",
+    "metadata": {
+      "start_time_unix_secs": 1784764945,
+      "accepted_time_unix_secs": 1784764945,
+      "call_duration_secs": 1,
+      "cost": 5,
+      "deletion_settings": {
+        "deletion_time_unix_secs": null,
+        "deleted_logs_at_time_unix_secs": null,
+        "deleted_audio_at_time_unix_secs": null,
+        "deleted_transcript_at_time_unix_secs": null,
+        "delete_transcript_and_pii": false,
+        "delete_audio": false
+      },
+      "feedback": {
+        "type": null,
+        "overall_score": null,
+        "likes": 0,
+        "dislikes": 0,
+        "rating": null,
+        "comment": null
+      },
+      "authorization_method": "signed_url",
+      "charging": {
+        "dev_discount": false,
+        "is_burst": false,
+        "tier": "scale_2024_08_10",
+        "llm_usage": {
+          "irreversible_generation": {
+            "model_usage": {}
+          },
+          "initiated_generation": {
+            "model_usage": {}
+          }
+        },
+        "llm_price": 0.0,
+        "llm_charge": 0,
+        "call_charge": 5,
+        "platform_charge": 5,
+        "platform_usage": {
+          "category_usage": {
+            "voice": {
+              "credits": 5,
+              "price": 0.0006649228570361932,
+              "quantity": 0.008311535712952416
+            }
+          }
+        },
+        "platform_price": 0.0006649228570361932,
+        "free_minutes_consumed": 0.0,
+        "free_llm_dollars_consumed": 0.0,
+        "tts_usage": {
+          "primary_tts_model": "eleven_flash_v2",
+          "total_audio_output_seconds": 0.0,
+          "total_characters": 5,
+          "per_voice_usage": []
+        },
+        "asr_usage": {
+          "asr_model": "scribe_realtime",
+          "total_transcription_calls": 0,
+          "total_audio_input_seconds": 0.0
+        }
+      },
+      "phone_call": {
+        "direction": "outbound",
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+61414724947",
+        "type": "twilio",
+        "stream_sid": "MZe40fa6faaa0b932a966297ede43475bb",
+        "call_sid": "CA794ed3914f80d55f6f7970c61ca0caf8"
+      },
+      "batch_call": {
+        "batch_call_id": "btcal_5601ky5gv17dejkrftx32mh18sr7",
+        "batch_call_recipient_id": "rcpt_0101ky5gv199em7a69ahgaamqa6t"
+      },
+      "termination_reason": "Call ended by remote party",
+      "error": null,
+      "warnings": [],
+      "main_language": "en",
+      "rag_usage": null,
+      "text_only": false,
+      "features_usage": {
+        "language_detection": {
+          "enabled": true,
+          "used": false
+        },
+        "transfer_to_agent": {
+          "enabled": false,
+          "used": false
+        },
+        "transfer_to_number": {
+          "enabled": false,
+          "used": false
+        },
+        "multivoice": {
+          "enabled": false,
+          "used": false
+        },
+        "dtmf_tones": {
+          "enabled": false,
+          "used": false
+        },
+        "external_mcp_servers": {
+          "enabled": false,
+          "used": false
+        },
+        "pii_zrm_workspace": false,
+        "pii_zrm_agent": false,
+        "tool_dynamic_variable_updates": {
+          "enabled": false,
+          "used": false
+        },
+        "is_livekit": false,
+        "voicemail_detection": {
+          "enabled": true,
+          "used": false
+        },
+        "dtmf_input": {
+          "enabled": false,
+          "used": false
+        },
+        "workflow": {
+          "enabled": false,
+          "tool_node": {
+            "enabled": false,
+            "used": false
+          },
+          "standalone_agent_node": {
+            "enabled": false,
+            "used": false
+          },
+          "phone_number_node": {
+            "enabled": false,
+            "used": false
+          },
+          "end_node": {
+            "enabled": false,
+            "used": false
+          }
+        },
+        "agent_testing": {
+          "enabled": true,
+          "tests_ran_after_last_modification": false,
+          "tests_ran_in_last_7_days": false
+        },
+        "versioning": {
+          "enabled": true,
+          "used": false
+        },
+        "file_input": {
+          "enabled": false,
+          "used": false
+        }
+      },
+      "eleven_assistant": {
+        "is_eleven_assistant": false
+      },
+      "initiator_id": null,
+      "conversation_initiation_source": "twilio",
+      "conversation_initiation_source_version": null,
+      "timezone": "America/Chicago",
+      "async_metadata": null,
+      "whatsapp": null,
+      "sms": null,
+      "agent_created_from": "template",
+      "agent_last_updated_from": "ui",
+      "voice_rewards": [],
+      "cost_fiat": 0.0006649228570361932
+    },
+    "analysis": {
+      "evaluation_criteria_results": {},
+      "data_collection_results": {
+        "call_outcome": {
+          "data_collection_id": "call_outcome",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "meeting_booked": {
+          "data_collection_id": "meeting_booked",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "meeting_date": {
+          "data_collection_id": "meeting_date",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "meeting_time": {
+          "data_collection_id": "meeting_time",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "email_confirmed": {
+          "data_collection_id": "email_confirmed",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "corrected_email": {
+          "data_collection_id": "corrected_email",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "reschedule_requested": {
+          "data_collection_id": "reschedule_requested",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "reschedule_time": {
+          "data_collection_id": "reschedule_time",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "call_summary": {
+          "data_collection_id": "call_summary",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        "lead_intent": {
+          "data_collection_id": "lead_intent",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        }
+      },
+      "evaluation_criteria_results_list": [],
+      "data_collection_results_list": [
+        {
+          "data_collection_id": "call_outcome",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "meeting_booked",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "meeting_date",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "meeting_time",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "email_confirmed",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "corrected_email",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "reschedule_requested",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "reschedule_time",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "call_summary",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        },
+        {
+          "data_collection_id": "lead_intent",
+          "value": null,
+          "json_schema": null,
+          "rationale": "No transcript to evaluate"
+        }
+      ],
+      "call_successful": "success",
+      "call_success_score": null,
+      "transcript_summary": "Summary couldn't be generated for this call.",
+      "call_summary_title": null,
+      "scoped": [],
+      "sentiment_analysis": null
+    },
+    "visited_agents": [],
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Darren Watt",
+        "first_name": "Darren",
+        "email": "darrenw@atcwilliams.com.au",
+        "title": "Chief Executive Officer",
+        "company_name": "Atc Williams",
+        "industry": "mining & metals",
+        "Linkedin": "http://www.linkedin.com/in/darrenlwatt",
+        "last_email_sent": "16th June",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "system__agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+        "system__agent_turns": 0,
+        "system__current_agent_turns": 0,
+        "system__current_subagent_turns": 0,
+        "system__current_agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+        "system__conversation_id": "conv_3001ky64f4bvf4yv1nv0m1vbckf2",
+        "system__call_duration_secs": 0,
+        "system__time_utc": "2026-07-23T00:02:26.293827+00:00",
+        "system__time": "Wednesday, 19:02 22 July 2026",
+        "system__timezone": "America/Chicago",
+        "system__is_text_only": false,
+        "system__channel": "twilio",
+        "system__caller_id": "+15013831225",
+        "system__called_number": "+61414724947",
+        "system__call_sid": "CA794ed3914f80d55f6f7970c61ca0caf8",
+        "system__conversation_history": "{\"x-elevenlabs-history\": true, \"entries\": [{\"role\": \"agent\", \"message\": \"Hello\"}]}",
+        "system__user_id": "+61414724947",
+        "system__initiator_id": null
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      },
+      "tool_mock_overrides": {}
+    },
+    "environment": "production",
+    "hiding_reason": null,
+    "smb_metadata": null,
+    "conversation_id": "conv_3001ky64f4bvf4yv1nv0m1vbckf2",
+    "has_audio": true,
+    "has_user_audio": true,
+    "has_response_audio": true,
+    "has_auxiliary_audio": false,
+    "transcript": [],
+    "tag_ids": [],
+    "realtime_config_snapshots": null,
+    "otlp_traces": null
+  }
+}

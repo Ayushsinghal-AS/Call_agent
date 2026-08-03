@@ -1,0 +1,84 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1783619366,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_2501kx3zywtdf0mtwrj7tgk182rw",
+    "user_id": "12036751079",
+    "failure_reason": "no-answer",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+12036751079",
+        "ToState": "CT",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Thu, 09 Jul 2026 17:49:26 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "480",
+        "CallerState": "AR",
+        "ToZip": "06457",
+        "SequenceNumber": "2",
+        "CallSid": "CA02d760675c28c8dad57c8e1e98bfb588",
+        "To": "+12036751079",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "06457",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "NEW HAVEN",
+        "CallStatus": "no-answer",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "NEW HAVEN",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "CT",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "12036751079"
+      }
+    },
+    "batch_call_id": "btcal_7301kx3zex5dfcprn1d1tgr2rj6x",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": null,
+        "conversation": null,
+        "agent": null
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "company_name": "Merck",
+        "title": "Senior Director, Operations Program Lead, Oncology",
+        "email": "christopher_milardo@merck.com",
+        "last_email_sent": "6/16/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "first_name": "Christopher"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

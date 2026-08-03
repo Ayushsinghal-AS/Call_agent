@@ -1,0 +1,84 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1783619142,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_4601kx3zrd7rfa3t5rn709zmhy5g",
+    "user_id": "12156282308",
+    "failure_reason": "unknown",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+12156282308",
+        "ToState": "PA",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Thu, 09 Jul 2026 17:45:41 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "480",
+        "CallerState": "AR",
+        "ToZip": "19477",
+        "SequenceNumber": "1",
+        "CallSid": "CAd43b8abfab21299ccc608dcd7c090735",
+        "To": "+12156282308",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "19477",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "AMBLER",
+        "CallStatus": "failed",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "AMBLER",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "PA",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "12156282308"
+      }
+    },
+    "batch_call_id": "btcal_7301kx3zex5dfcprn1d1tgr2rj6x",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": null,
+        "conversation": null,
+        "agent": null
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "company_name": "Merck",
+        "title": "Executive Director, Data Science and Scientific Informatics, Research & Development Sciences, MRL IT",
+        "email": "antong.chen@merck.com",
+        "last_email_sent": "6/11/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "first_name": "Antong"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

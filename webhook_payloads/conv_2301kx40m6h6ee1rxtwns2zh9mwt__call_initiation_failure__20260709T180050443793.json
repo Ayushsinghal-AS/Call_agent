@@ -1,0 +1,84 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1783620050,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_2301kx40m6h6ee1rxtwns2zh9mwt",
+    "user_id": "17046890720",
+    "failure_reason": "busy",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+17046890720",
+        "ToState": "NC",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Thu, 09 Jul 2026 18:00:50 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "603",
+        "CallerState": "AR",
+        "ToZip": "28056",
+        "SequenceNumber": "1",
+        "CallSid": "CAf0ef233fda998ecf161940ae1e9293b1",
+        "To": "+17046890720",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "28056",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "GASTONIA",
+        "CallStatus": "busy",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "GASTONIA",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "NC",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "17046890720"
+      }
+    },
+    "batch_call_id": "btcal_7301kx3zex5dfcprn1d1tgr2rj6x",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": null,
+        "conversation": null,
+        "agent": null
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "company_name": "Children's Home Society of North Carolina",
+        "title": "Chief Technology Officer",
+        "email": "akim@chsnc.org",
+        "last_email_sent": "6/11/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "first_name": "Allen"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1784051504,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_4801kxgw21jxe379xxc892yryve4",
+    "user_id": "+12673053910",
+    "failure_reason": "unknown",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+12673053910",
+        "ToState": "PA",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Tue, 14 Jul 2026 17:51:44 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "404",
+        "CallerState": "AR",
+        "ToZip": "19477",
+        "SequenceNumber": "2",
+        "CallSid": "CAd1a8c6307f8cfc752feb32a365dedc73",
+        "To": "+12673053910",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "19477",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "NORTH WALES",
+        "CallStatus": "failed",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "NORTH WALES",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "PA",
+        "ErrorCode": "13224",
+        "FromZip": "71653",
+        "ErrorMessage": "invalid phone number ",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+12673053910"
+      }
+    },
+    "batch_call_id": "btcal_3501kxgq9tsbfwk9rhgyrxgz43rv",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Donna Yosua",
+        "first_name": "Donna",
+        "email": "donna.yosua@merck.com",
+        "title": "Director, Master Data Management and Data Governance",
+        "company_name": "merck",
+        "industry": "pharmaceuticals",
+        "Linkedin": "http://www.linkedin.com/in/donna-szarek-yosua-11211b",
+        "last_email_sent": "6/19/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

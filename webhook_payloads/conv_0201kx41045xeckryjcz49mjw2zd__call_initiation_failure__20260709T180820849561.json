@@ -1,0 +1,84 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1783620500,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_0201kx41045xeckryjcz49mjw2zd",
+    "user_id": "16155669251",
+    "failure_reason": "no-answer",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+16155669251",
+        "ToState": "TN",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Thu, 09 Jul 2026 18:08:20 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "487",
+        "CallerState": "AR",
+        "ToZip": "37235",
+        "SequenceNumber": "2",
+        "CallSid": "CAc17f9d797bf749835544c54f5facaafb",
+        "To": "+16155669251",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "37235",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "NASHVILLE",
+        "CallStatus": "no-answer",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "NASHVILLE",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "TN",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "16155669251"
+      }
+    },
+    "batch_call_id": "btcal_7301kx3zex5dfcprn1d1tgr2rj6x",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": null,
+        "conversation": null,
+        "agent": null
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "company_name": "Metro Nashville Public Schools",
+        "title": "Senior Manager, Enterprise Applications - Staff",
+        "email": "ardee.chua@mnps.org",
+        "last_email_sent": "6/11/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "first_name": "Ardee"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}

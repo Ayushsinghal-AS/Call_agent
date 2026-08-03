@@ -1,0 +1,99 @@
+{
+  "type": "call_initiation_failure",
+  "event_timestamp": 1784050266,
+  "data": {
+    "agent_id": "agent_5201kwef0mjmebnt49nv84z47mge",
+    "agent_name": "Outbound Sales Representative",
+    "conversation_id": "conv_4901kxgtvh07fksbtm62xffhmgef",
+    "user_id": "+17325943144",
+    "failure_reason": "no-answer",
+    "metadata": {
+      "type": "twilio",
+      "body": {
+        "Called": "+17325943144",
+        "ToState": "NJ",
+        "CallerCountry": "US",
+        "Direction": "outbound-api",
+        "Timestamp": "Tue, 14 Jul 2026 17:31:06 +0000",
+        "CallbackSource": "call-progress-events",
+        "SipResponseCode": "487",
+        "CallerState": "AR",
+        "ToZip": "07065",
+        "SequenceNumber": "2",
+        "CallSid": "CAd20d74ad2b876f7935668627f18cfb7e",
+        "To": "+17325943144",
+        "CallerZip": "71653",
+        "ToCountry": "US",
+        "CalledZip": "07065",
+        "ApiVersion": "2010-04-01",
+        "CalledCity": "RAHWAY",
+        "CallStatus": "no-answer",
+        "Duration": "0",
+        "From": "+15013831225",
+        "CallDuration": "0",
+        "AccountSid": "AC47551c06ee34b6d9f944947151f24101",
+        "CalledCountry": "US",
+        "CallerCity": "LAKE VILLAGE",
+        "ToCity": "RAHWAY",
+        "FromCountry": "US",
+        "Caller": "+15013831225",
+        "FromCity": "LAKE VILLAGE",
+        "CalledState": "NJ",
+        "FromZip": "71653",
+        "FromState": "AR"
+      },
+      "phone_call": {
+        "phone_number_id": "phnum_8401kkb9e7kxe5v80xqx56fd6thj",
+        "agent_number": "+15013831225",
+        "external_number": "+17325943144"
+      }
+    },
+    "batch_call_id": "btcal_3501kxgq9tsbfwk9rhgyrxgz43rv",
+    "conversation_initiation_client_data": {
+      "conversation_config_override": {
+        "asr": null,
+        "turn": null,
+        "tts": {
+          "model_id": null,
+          "voice_id": null,
+          "stability": null,
+          "speed": null,
+          "similarity_boost": null
+        },
+        "conversation": null,
+        "agent": {
+          "first_message": null,
+          "language": null,
+          "max_conversation_duration_message": null,
+          "prompt": null
+        }
+      },
+      "custom_llm_extra_body": {},
+      "user_id": null,
+      "source_info": {
+        "source": null,
+        "version": null
+      },
+      "branch_id": null,
+      "environment": null,
+      "starting_workflow_node_id": null,
+      "dynamic_variables": {
+        "Full Name": "Alquon Hodges",
+        "first_name": "Alquon",
+        "email": "alquon.hodges@merck.com",
+        "title": "Director, Project Management",
+        "company_name": "Merck",
+        "industry": "pharmaceuticals",
+        "Linkedin": "http://www.linkedin.com/in/alquon-hodges-mba-ma-pmp-8a080837",
+        "last_email_sent": "6/11/2026",
+        "email_subject": "Power Platform 2 Weeks' Trial for {{companyName}}",
+        "Status": "No answer"
+      },
+      "tool_mock_config": {
+        "mocking_strategy": "none",
+        "fallback_strategy": "raise_error",
+        "mocked_tool_names": []
+      }
+    }
+  }
+}
